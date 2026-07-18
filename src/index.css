@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  /* Cores Base Meiry Cakes (Template REVOTEK Store) */
+  --brand-primary: #E6A19E;      /* Rosa Antigo */
+  --brand-primary-hover: #D88F8C;
+  --brand-primary-light: #FCECEB;
+  --brand-secondary: #3D2314;    /* Chocolate */
+  --brand-secondary-hover: #2F1B0F;
+  --brand-bg: #FCF8F5;           /* Off-white Crema */
+  --brand-accent: #D4AF37;       /* Dourado */
+  --brand-accent-hover: #B8962E;
+  --brand-text: #4E3F3B;         /* Cinza-chocolate suave para leitura */
+  --brand-text-dark: #2A170C;
+}
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-primary-light: var(--brand-primary-light);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-hover: var(--brand-secondary-hover);
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-hover: var(--brand-accent-hover);
+  --color-brand-text: var(--brand-text);
+  --color-brand-text-dark: var(--brand-text-dark);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Custom scrollbar for premium look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--brand-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-primary-hover);
+}
